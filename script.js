@@ -3,7 +3,7 @@ const D=window.SPREADSHIT;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const fmt=n=>Number.isInteger(n)?String(n):n.toFixed(1).replace(/\.0$/,'');
 
-const messages=["Verifying deposits…","Checking decimal integrity…","Reviewing one-week contracts…","Recounting Nat's Saturday…","Consulting VAR…","Results certified. Probably."];
+const messages=["Verifying deposits…","Checking decimal integrity…","Reviewing one-week contracts…","Recounting Nat's Saturday 1/8…","Consulting VAR…","Results certified. Probably."];
 let ix=0; const bm=$("#bootmsg");
 const bt=setInterval(()=>{ix=Math.min(ix+1,messages.length-1);bm.textContent=messages[ix]},330);
 addEventListener("load",()=>setTimeout(()=>{clearInterval(bt);$("#boot").classList.add("done")},2050));
